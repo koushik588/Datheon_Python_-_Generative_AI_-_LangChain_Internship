@@ -1,0 +1,27 @@
+
+Invoice Number: INV-2026-101
+Customer: ABC Technologies
+Invoice Date: 06-12-2026
+
+
+PROMPT_TEMPLATE = """
+You are an expert invoice data extraction assistant.
+
+Extract the following fields from the invoice:
+- invoice_number
+- customer_name
+- invoice_date
+- item
+- quantity
+- unit_price
+- total_amount
+
+Instructions:
+- Do not make up missing information.
+- Convert dates into YYYY-MM-DD format.
+- Quantity must be an integer.
+- Prices must be numeric values.
+
+Invoice Text:
+{invoice_text}
+"""
